@@ -1,7 +1,7 @@
 name: Gerar voz (Edge TTS)
 on:
   push:
-    paths: ["roteiros/**"]
+    paths: ["roteiros/**", "voz/**"]
   workflow_dispatch:
 permissions:
   contents: write
